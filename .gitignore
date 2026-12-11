@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local models and case data
+*.gguf
+*.evtx
+*.log
+!/demo/auth.log
+/evidence/
+/cases/
+/reports/
+/*-report.json
